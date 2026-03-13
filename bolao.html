@@ -18,7 +18,60 @@
 </header>
 
 <body>
-    
+    <h1>Formulário</h1>
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label for="name">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" required>
+            <br><br>
+
+            <label for="senha">Código de acesso:</label>
+            <input type="password" id="senha" name="senha" required>
+            <br><br>
+
+            <label for="data">Quando você viu o filme?</label>
+            <input type="date" id="date" name="date" required>
+            <br><br>
+
+            <label for="categoria">Categoria do filme:</label>
+            <select id="categoria" nome="categoria">
+                <option value="melhor_filme">Melhor Filme</option>
+                <option value="melhor_ator">Melhor Ator</option>
+                <option value="melhor_atriz">Melhor Atriz</option>
+                <option value="melhor_direcao">Melhor Direção</option>
+            </select>
+
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Palpites</legend>
+
+            <p><strong>Escolha seu ator favorito</strong></p> 
+            <input type="radio" id="emma_stone" name="ator_favorito" value="emma_stone">
+            <label for="emma_stone">Emma Stone</label><br>
+
+            <input type="radio" id="kate_hudson" name="ator_favorito" value="kate_hudson">
+            <label for="kate_hudson">Kate Hudson</label><br>
+
+            <input type="radio" id="wagner_moura" name="ator_favorito" value="wagner_moura">
+            <label for="wagner_moura">Wagner Moura</label>
+            <br><br>
+
+            <label for="confianca">Nível de confiança na vitória brasileira:</label>
+            <input type="range" id="confianca" name="confianca" min="0" max="10" step="1">
+            <br><br>
+
+            <label for="justificativa">Justificativa técnica:</label><br>
+            <textarea id="justificativa" name="justificativa" rows="5" cols="50"></textarea>
+
+        </fieldset>
+    </form>
  </body>
 
 <footer>
